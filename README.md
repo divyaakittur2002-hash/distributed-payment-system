@@ -1,13 +1,13 @@
-# 💳 Distributed Payment Processing & Fraud Detection System
+# Distributed Payment Processing & Fraud Detection System
 
-## 📌 Overview
+## Overview
 A distributed microservices-based payment processing system that handles transaction ingestion, fraud detection, and event-driven processing using Kafka.
 
 This system simulates real-world fintech workflows with basic fraud detection and a scalable architecture.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Java + Spring Boot**
 - **Apache Kafka** (Event Streaming)
@@ -17,7 +17,7 @@ This system simulates real-world fintech workflows with basic fraud detection an
 
 ---
 
-## 🚀 Features
+## Features
 
 - ✔ Event-driven architecture using Kafka  
 - ✔ Idempotent Kafka producer configuration  
@@ -26,7 +26,7 @@ This system simulates real-world fintech workflows with basic fraud detection an
 
 ---
 
-## ⚙️ How to Run
+## How to Run
 
 ```bash
 # Clone the repository
